@@ -27,7 +27,7 @@ used for LC-MS/MS peptide identification, e.g., Rattus norvegicus}
 Global protein expression feature annotation
 }
 \details{
-PROT feature annotation is only available via download from Google Cloud Storage:
-\url{https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/PROT_FEATURE_ANNOT.rda}.
+PROT feature annotation is only available via download:
+\url{https://dphqiv9oyjcoc.cloudfront.net/feature-annot/PROT_FEATURE_ANNOT.txt}.
 You can use \code{\link[MotrpacRatTraining6mo:load_feature_annotation]{MotrpacRatTraining6mo::load_feature_annotation()}} to download and return this file.
 }

@@ -368,8 +368,8 @@ NULL
 #'   \item{\code{assay}}{character, assay "PROT"} 
 #'}
 #' @details 
-#'   PROT feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/PROT_FEATURE_ANNOT.rda>.
+#'   PROT feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/feature-annot/PROT_FEATURE_ANNOT.txt>.
 #'   You can use [MotrpacRatTraining6mo::load_feature_annotation()] to download and return this file. 
 #' @name PROT_FEATURE_ANNOT
 #' @source \code{pass1b-06/results/proteomics-untargeted/*/prot-pr/*rii-results.txt}
@@ -402,8 +402,8 @@ NULL
 #'   \item{\code{assay}}{character, assay "ACETYL"} 
 #'}
 #' @details 
-#'   PHOSPHO feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/PHOSPHO_FEATURE_ANNOT.rda>.
+#'   ACETYL feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/feature-annot/ACETYL_FEATURE_ANNOT.txt>.
 #'   You can use [MotrpacRatTraining6mo::load_feature_annotation()] to download and return this file. 
 #' @name ACETYL_FEATURE_ANNOT
 #' @source \code{pass1b-06/results/proteomics-untargeted/*/prot-ac/*rii-results.txt}
@@ -436,8 +436,8 @@ NULL
 #'   \item{\code{assay}}{character, assay "UBIQ"} 
 #'}
 #' @details 
-#'   UBIQ feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/UBIQ_FEATURE_ANNOT.rda>.
+#'   UBIQ feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/feature-annot/UBIQ_FEATURE_ANNOT.txt>.
 #'   You can use [MotrpacRatTraining6mo::load_feature_annotation()] to download and return this file. 
 #' @name UBIQ_FEATURE_ANNOT
 #' @source \code{pass1b-06/results/proteomics-untargeted/*/prot-ub/*rii-results.txt}
@@ -470,8 +470,8 @@ NULL
 #'   \item{\code{assay}}{character, assay "PHOSPHO"} 
 #'}
 #' @details 
-#'   PHOSPHO feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/PHOSPHO_FEATURE_ANNOT.rda>.
+#'   PHOSPHO feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/feature-annot/PHOSPHO_FEATURE_ANNOT.txt>.
 #'   You can use [MotrpacRatTraining6mo::load_feature_annotation()] to download and return this file. 
 #' @name PHOSPHO_FEATURE_ANNOT
 #' @source \code{pass1b-06/results/proteomics-untargeted/*/prot-ph/*rii-results.txt}
@@ -501,8 +501,8 @@ NULL
 #' @name TRNSCRPT_FEATURE_ANNOT
 #' @source <https://ftp.ensembl.org/pub/release-95/gtf/rattus_norvegicus/Rattus_norvegicus.Rnor_6.0.95.gtf.gz>
 #' @details 
-#'   TRNSCRPT feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/TRNSCRPT_FEATURE_ANNOT.rda>.
+#'   TRNSCRPT feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/feature-annot/TRNSCRPT_FEATURE_ANNOT.txt>.
 #'   You can use [MotrpacRatTraining6mo::load_feature_annotation()] to download and return this file. 
 NULL
 

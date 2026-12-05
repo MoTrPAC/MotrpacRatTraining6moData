@@ -37,7 +37,7 @@ localized by LC-MS/MS fragmentation}
 Protein phosphorylation feature annotation
 }
 \details{
-PHOSPHO feature annotation is only available via download from Google Cloud Storage:
-\url{https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/PHOSPHO_FEATURE_ANNOT.rda}.
+PHOSPHO feature annotation is only available via download:
+\url{https://dphqiv9oyjcoc.cloudfront.net/feature-annot/PHOSPHO_FEATURE_ANNOT.txt}.
 You can use \code{\link[MotrpacRatTraining6mo:load_feature_annotation]{MotrpacRatTraining6mo::load_feature_annotation()}} to download and return this file.
 }

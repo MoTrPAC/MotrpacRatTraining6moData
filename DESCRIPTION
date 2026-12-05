@@ -57,6 +57,7 @@ Remotes:
     MoTrPAC/MotrpacRatTraining6mo,
     YuLab-SMU/ggtree,
     cran/repfdr
+biocViews:
 Encoding: UTF-8
 LazyData: true
 LazyDataCompression: bzip2
