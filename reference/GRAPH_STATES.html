@@ -15,7 +15,7 @@ did not meet the cutoff for that feature."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">MotrpacRatTraining6moData</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2.0.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2.2.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -100,20 +100,20 @@ NA if the state at any of the four time points is NA.</p></dd>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
     <p>Given the posteriors Pr(h|z_i) computed using <code><a href="https://rdrr.io/pkg/repfdr/man/repfdr.html" class="external-link">repfdr::repfdr()</a></code> where h is a configuration
-vector in -1,0,1^8 (specifying the 8 analyzed groups, 4 time points in males and females),
+vector in {-1,0,1}^8 (specifying the 8 analyzed groups, 4 time points in males and females),
 and z_i is the vector of z-scores of analyte i, we assign analytes to "states".
-A state is a tuple (s_m,j, s_f,j), where s_m,j is the differential abundance
+A state is a tuple (s_{m,j}, s_{f,j}), where s_{m,j} is the differential abundance
 state null, up, or down (0,1, and -1 in the notation above, respectively) in males
-at time point j, and s_f,j is defined similarly for females (at time point j).
+at time point j, and s_{f,j} is defined similarly for females (at time point j).
 Thus, we have nine possible states in each time point.
 For example, assume we inspect analyte i in time point j, asking if the abundance is
 up-regulated in males while null in females. Then, we sum over all posteriors Pr(h|z_i)
 such that males are up-regulated and females have 0.
 If the resulting value is greater than 0.5, then we say that analyte i belongs to the
-node set S(s_m,j, s_f,j). Thus, we use S(s_m,j, s_f,j) to denote all analytes
-that belong to a state (s_m,j, s_f,j).
+node set S(s_{m,j}, s_{f,j}). Thus, we use S(s_{m,j}, s_{f,j}) to denote all analytes
+that belong to a state (s_{m,j}, s_{f,j}).
 Then, for every pair of states from adjacent time points j and j+1 we define their
-edge set as the intersection of S(s_m,j, s_f,j) and S(s_m,j+1, s_f,j+1).
+edge set as the intersection of S(s_{m,j}, s_{f,j}) and S(s_{m,j+1}, s_{f,j+1}).
 Thus, thenode sets edge sets together define a tree structure that represent different
 differential patterns over sex and time.</p>
     </div>

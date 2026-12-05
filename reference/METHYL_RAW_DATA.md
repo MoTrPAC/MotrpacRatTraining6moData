@@ -30,9 +30,10 @@ Reads were demultiplexed with bcl2fastq (version 2.20) using options
 (Illumina, San Diego, CA, USA), and UMIs in the index FASTQ files were
 attached to the read FASTQ files. The regular 5' and 3' adapters were
 trimmed with TrimGalore (v1.18), and the diversity adapter that is about
-0 to 3 bases of RDD (R=A or G and D=A, G, or T) that is added before YGG
-(Y=C or T depending on the methylation) from the YGG MspI cut signature
-was trimmed with the NuGEN script "trimRRBSdiversityAdaptCustomers.py"
+0 to 3 bases of RDD (R={A or G} and D={A, G, or T}) that is added before
+YGG (Y={C or T} depending on the methylation) from the YGG MspI cut
+signature was trimmed with the NuGEN script
+"trimRRBSdiversityAdaptCustomers.py"
 (<https://github.com/nugentechnologies/NuMetRRBS>). FastQC (v0.11.8) was
 used to generate pre-alignment QC metrics3. Bismark (v0.20.0) was used
 to index and align reads to release 96 of the Ensembl Rattus norvegicus

@@ -80,20 +80,22 @@ A data frame with 34244 rows and 10 variables:
 
 Given the posteriors Pr(h\|z_i) computed using
 [`repfdr::repfdr()`](https://rdrr.io/pkg/repfdr/man/repfdr.html) where h
-is a configuration vector in -1,0,1^8 (specifying the 8 analyzed groups,
-4 time points in males and females), and z_i is the vector of z-scores
-of analyte i, we assign analytes to "states". A state is a tuple (s_m,j,
-s_f,j), where s_m,j is the differential abundance state null, up, or
-down (0,1, and -1 in the notation above, respectively) in males at time
-point j, and s_f,j is defined similarly for females (at time point j).
-Thus, we have nine possible states in each time point. For example,
-assume we inspect analyte i in time point j, asking if the abundance is
-up-regulated in males while null in females. Then, we sum over all
-posteriors Pr(h\|z_i) such that males are up-regulated and females have
-0. If the resulting value is greater than 0.5, then we say that analyte
-i belongs to the node set S(s_m,j, s_f,j). Thus, we use S(s_m,j, s_f,j)
-to denote all analytes that belong to a state (s_m,j, s_f,j). Then, for
-every pair of states from adjacent time points j and j+1 we define their
-edge set as the intersection of S(s_m,j, s_f,j) and S(s_m,j+1, s_f,j+1).
-Thus, thenode sets edge sets together define a tree structure that
-represent different differential patterns over sex and time.
+is a configuration vector in {-1,0,1}^8 (specifying the 8 analyzed
+groups, 4 time points in males and females), and z_i is the vector of
+z-scores of analyte i, we assign analytes to "states". A state is a
+tuple (s\_{m,j}, s\_{f,j}), where s\_{m,j} is the differential abundance
+state null, up, or down (0,1, and -1 in the notation above,
+respectively) in males at time point j, and s\_{f,j} is defined
+similarly for females (at time point j). Thus, we have nine possible
+states in each time point. For example, assume we inspect analyte i in
+time point j, asking if the abundance is up-regulated in males while
+null in females. Then, we sum over all posteriors Pr(h\|z_i) such that
+males are up-regulated and females have 0. If the resulting value is
+greater than 0.5, then we say that analyte i belongs to the node set
+S(s\_{m,j}, s\_{f,j}). Thus, we use S(s\_{m,j}, s\_{f,j}) to denote all
+analytes that belong to a state (s\_{m,j}, s\_{f,j}). Then, for every
+pair of states from adjacent time points j and j+1 we define their edge
+set as the intersection of S(s\_{m,j}, s\_{f,j}) and S(s\_{m,j+1},
+s\_{f,j+1}). Thus, thenode sets edge sets together define a tree
+structure that represent different differential patterns over sex and
+time.

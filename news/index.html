@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">MotrpacRatTraining6moData</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2.0.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">2.2.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -33,6 +33,22 @@
       <small>Source: <a href="https://github.com/MoTrPAC/MotrpacRatTraining6moData/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="2.2.0" id="motrpacrattraining6modata-220-2026-12-04">MotrpacRatTraining6moData 2.2.0 (2026-12-04)<a class="anchor" aria-label="anchor" href="#motrpacrattraining6modata-220-2026-12-04"></a></h2>
+<ul><li>Files that must be downloaded separately (ATAC and METHYL sample-level data and feature annotations) are now served from a CDN, <code>https://dphqiv9oyjcoc.cloudfront.net/</code>, instead of Google Cloud Storage. All links in the help pages and README point to the CDN, and the README has a new section, “Download the full epigenomics data” (<a href="https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/51" class="external-link">#51</a>, <a href="https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/52" class="external-link">#52</a>).</li>
+<li>Fix the broken download links for <code>PROT_FEATURE_ANNOT</code>, <code>PHOSPHO_FEATURE_ANNOT</code>, <code>ACETYL_FEATURE_ANNOT</code>, <code>UBIQ_FEATURE_ANNOT</code> and <code>TRNSCRPT_FEATURE_ANNOT</code>. They now point to tab-delimited <code>.txt</code> files. The <code>ACETYL_FEATURE_ANNOT</code> help page no longer refers to PHOSPHO (<a href="https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/53" class="external-link">#53</a>).</li>
+<li>Braces now display in the <code>GRAPH_STATES</code>, <code>METHYL_RAW_COUNTS</code> and <code>METHYL_RAW_DATA</code> help pages, e.g. <code>{-1,0,1}^8</code>.</li>
+<li>The suggested package <code>repfdr</code> was archived on CRAN; it is now installed from its GitHub mirror, <code>cran/repfdr</code>.</li>
+<li>
+<code>LICENSE</code> now uses the two-line format that R requires. The full MIT license text is in <code>LICENSE.md</code>.</li>
+<li>The pkgdown home page links to the Nature paper instead of the bioRxiv preprint.</li>
+<li>Documentation is generated with roxygen2 8.1.2. <code>R CMD check</code> passes with no notes.</li>
+<li>Development: add <code>.github/CONTRIBUTING.md</code> with setup instructions, and an empty <code>biocViews:</code> field in <code>DESCRIPTION</code> so Bioconductor dependencies can be installed. The <code>document</code> workflow uses <code>GITHUB_TOKEN</code> instead of an expired personal token, and all workflows use <code>actions/checkout@v7</code>.</li>
+</ul></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="2.1.0" id="motrpacrattraining6modata-210-2025-08-13">MotrpacRatTraining6moData 2.1.0 (2025-08-13)<a class="anchor" aria-label="anchor" href="#motrpacrattraining6modata-210-2025-08-13"></a></h2>
+<ul><li>Update the README and vignette, including references to the published Nature paper. The README now describes the licenses: MIT for the code and CC BY 4.0 for the data (<a href="https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/50" class="external-link">#50</a>).</li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="2.0.0" id="motrpacrattraining6modata-200-2023-11-08">MotrpacRatTraining6moData 2.0.0 (2023-11-08)<a class="anchor" aria-label="anchor" href="#motrpacrattraining6modata-200-2023-11-08"></a></h2>
 <ul><li>Replace all instances of <code>t65-aorta</code> with <code>t99-vena-cava</code>, and <code>Aorta</code> with <code>Vena Cava</code>.</li>

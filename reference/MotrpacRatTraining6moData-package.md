@@ -21,6 +21,8 @@ Useful links:
 
 Authors:
 
+- Nicole Gay <nicole.r.gay@gmail.com>
+
 - Pierre Jean Beltran <pjeanbeltran@gmail.com>
 
 - David Amar <ddam.am@gmail.com>

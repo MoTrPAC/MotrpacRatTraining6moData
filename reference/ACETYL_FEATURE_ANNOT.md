@@ -73,9 +73,8 @@ A data frame with 18341 rows and 12 variables:
 
 ## Details
 
-PHOSPHO feature annotation is only available via download from Google
-Cloud Storage:
-<https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/feature-annot/PHOSPHO_FEATURE_ANNOT.rda>.
+ACETYL feature annotation is only available via download:
+<https://dphqiv9oyjcoc.cloudfront.net/feature-annot/ACETYL_FEATURE_ANNOT.txt>.
 You can use
 [`MotrpacRatTraining6mo::load_feature_annotation()`](https://motrpac.github.io/MotrpacRatTraining6mo/reference/load_feature_annotation.html)
 to download and return this file.

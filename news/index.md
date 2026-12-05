@@ -1,5 +1,43 @@
 # Changelog
 
+## MotrpacRatTraining6moData 2.2.0 (2026-12-04)
+
+- Files that must be downloaded separately (ATAC and METHYL sample-level
+  data and feature annotations) are now served from a CDN,
+  `https://dphqiv9oyjcoc.cloudfront.net/`, instead of Google Cloud
+  Storage. All links in the help pages and README point to the CDN, and
+  the README has a new section, “Download the full epigenomics data”
+  ([\#51](https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/51),
+  [\#52](https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/52)).
+- Fix the broken download links for `PROT_FEATURE_ANNOT`,
+  `PHOSPHO_FEATURE_ANNOT`, `ACETYL_FEATURE_ANNOT`, `UBIQ_FEATURE_ANNOT`
+  and `TRNSCRPT_FEATURE_ANNOT`. They now point to tab-delimited `.txt`
+  files. The `ACETYL_FEATURE_ANNOT` help page no longer refers to
+  PHOSPHO
+  ([\#53](https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/53)).
+- Braces now display in the `GRAPH_STATES`, `METHYL_RAW_COUNTS` and
+  `METHYL_RAW_DATA` help pages, e.g. `{-1,0,1}^8`.
+- The suggested package `repfdr` was archived on CRAN; it is now
+  installed from its GitHub mirror, `cran/repfdr`.
+- `LICENSE` now uses the two-line format that R requires. The full MIT
+  license text is in `LICENSE.md`.
+- The pkgdown home page links to the Nature paper instead of the bioRxiv
+  preprint.
+- Documentation is generated with roxygen2 8.1.2. `R CMD check` passes
+  with no notes.
+- Development: add `.github/CONTRIBUTING.md` with setup instructions,
+  and an empty `biocViews:` field in `DESCRIPTION` so Bioconductor
+  dependencies can be installed. The `document` workflow uses
+  `GITHUB_TOKEN` instead of an expired personal token, and all workflows
+  use `actions/checkout@v7`.
+
+## MotrpacRatTraining6moData 2.1.0 (2025-08-13)
+
+- Update the README and vignette, including references to the published
+  Nature paper. The README now describes the licenses: MIT for the code
+  and CC BY 4.0 for the data
+  ([\#50](https://github.com/MoTrPAC/MotrpacRatTraining6moData/issues/50)).
+
 ## MotrpacRatTraining6moData 2.0.0 (2023-11-08)
 
 - Replace all instances of `t65-aorta` with `t99-vena-cava`, and `Aorta`

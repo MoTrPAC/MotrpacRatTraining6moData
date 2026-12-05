@@ -35,12 +35,12 @@ Source:
 Gay N, Jean Beltran P, Amar D, Jimenez-Morales D, MoTrPAC Study Group
 (2026). *MotrpacRatTraining6moData: Data for analysis of the MoTrPAC
 endurance exercise training study in 6-month-old rats*. R package
-version 2.0.0, <https://motrpac.github.io/MotrpacRatTraining6moData/>.
+version 2.2.0, <https://motrpac.github.io/MotrpacRatTraining6moData/>.
 
     @Manual{,
       title = {MotrpacRatTraining6moData: Data for analysis of the MoTrPAC endurance exercise training study in 6-month-old rats},
       author = {Nicole Gay and Pierre {Jean Beltran} and David Amar and David Jimenez-Morales and {MoTrPAC Study Group}},
       year = {2026},
-      note = {R package version 2.0.0},
+      note = {R package version 2.2.0},
       url = {https://motrpac.github.io/MotrpacRatTraining6moData/},
     }
