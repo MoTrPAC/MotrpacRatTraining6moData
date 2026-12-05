@@ -55,7 +55,8 @@ Suggests:
 Remotes: 
     MoTrPAC/MotrpacBicQC,
     MoTrPAC/MotrpacRatTraining6mo,
-    YuLab-SMU/ggtree
+    YuLab-SMU/ggtree,
+    cran/repfdr
 Encoding: UTF-8
 LazyData: true
 LazyDataCompression: bzip2

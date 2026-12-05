@@ -24,8 +24,8 @@ A data frame with 7585076 rows and 12 variables:
 RRBS feature annotation
 }
 \details{
-METHYL feature annotation is only available via download from Google Cloud Storage:
-\url{https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/METHYL_FEATURE_ANNOT.rda}.
+METHYL feature annotation is only available via download:
+\url{https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/METHYL_FEATURE_ANNOT.rda}.
 You can use \code{\link[MotrpacRatTraining6mo:load_methyl_feature_annotation]{MotrpacRatTraining6mo::load_methyl_feature_annotation()}} to download and return this file.
 
 Only CpG sites with methylation coverage of >=10 in all samples were included for downstream analysis,

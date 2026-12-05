@@ -289,8 +289,8 @@
 #'   \item{\code{feature_ID}}{`r feature_ID()`}
 #' }
 #' @details 
-#'   METHYL feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/METHYL_FEATURE_ANNOT.rda>.
+#'   METHYL feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/METHYL_FEATURE_ANNOT.rda>.
 #'   You can use [MotrpacRatTraining6mo::load_methyl_feature_annotation()] to download and return this file. 
 #' 
 #'   Only CpG sites with methylation coverage of >=10 in all samples were included for downstream analysis,
@@ -339,8 +339,8 @@ NULL
 #'   \item{\code{geneStrand}}{integer, 1 (forward strand) or 2 (reverse strand)} 
 #' }
 #' @details 
-#'   ATAC feature annotation is only available via download from Google Cloud Storage:
-#'   <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/ATAC_FEATURE_ANNOT.rda>.
+#'   ATAC feature annotation is only available via download:
+#'   <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/ATAC_FEATURE_ANNOT.rda>.
 #'   You can use [MotrpacRatTraining6mo::load_atac_feature_annotation()] to download and return this file. 
 #' 
 #'   This table was generated using [MotrpacRatTraining6mo::get_peak_annotations()]. 
@@ -1203,8 +1203,8 @@ doctext = function(day){
 #' @title ATAC-seq raw counts
 #' @format A data frame with chromatin accessibility peaks in rows and samples (vial labels) in columns
 #' @details 
-#'   Unfiltered ATAC sample-level data are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/ATAC_BAT_RAW_COUNTS.rda> 
+#'   Unfiltered ATAC sample-level data are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/ATAC_BAT_RAW_COUNTS.rda> 
 #'   is the file for brown adipose tissue (BAT) data. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::load_sample_data()] or [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -1236,8 +1236,8 @@ NULL
 #' @description Normalized sample-level ATAC-seq (ATAC) data used for visualization and differential analysis
 #' @format A data frame with peaks in rows (\code{feature_ID}) and samples in columns (\code{viallabel})
 #' @details 
-#'   Unfiltered ATAC sample-level data are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/ATAC_BAT_NORM_DATA.rda> 
+#'   Unfiltered ATAC sample-level data are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/ATAC_BAT_NORM_DATA.rda> 
 #'   is the file for brown adipose tissue (BAT) data. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::load_sample_data()] or [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -1334,8 +1334,8 @@ NULL
 #' @description RRBS raw read counts; created by loading all bismark files into a single data object.
 #' @format A [edgeR::DGEList-class] object
 #' @details 
-#'   Raw METHYL data are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/METHYL_BAT_RAW_DATA.rda> 
+#'   Raw METHYL data are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/METHYL_BAT_RAW_DATA.rda> 
 #'   is the file for brown adipose tissue (BAT) data. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -1374,8 +1374,8 @@ NULL
 #' @description RRBS read counts data after filtering for CpG sites with methylation coverage of >=10 in all samples; used as input for the site clustering pipeline.
 #' @format A data frame of sites as rows. Each sample has two columns: one for the methylated counts ("Me"), and nother for the unmethylated counts ("Un").
 #' @details 
-#'   Unfiltered METHYL sample-level data are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/METHYL_BAT_RAW_COUNTS.rda> 
+#'   Unfiltered METHYL sample-level data are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/METHYL_BAT_RAW_COUNTS.rda> 
 #'   is the file for brown adipose tissue (BAT) data. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::load_sample_data()] or [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -1416,8 +1416,8 @@ NULL
 #'   see [METHYL_RAW_DATA], [METHYL_RAW_COUNTS], and [METHYL_NORM_DATA].
 #' @format A data frame with CpG sites in rows (\code{feature_ID}) and samples in columns (\code{viallabel})
 #' @details 
-#'   Unfiltered METHYL sample-level data are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/METHYL_BAT_NORM_DATA.rda> 
+#'   Unfiltered METHYL sample-level data are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/METHYL_BAT_NORM_DATA.rda> 
 #'   is the file for brown adipose tissue (BAT) data. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::load_sample_data()] or [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -2572,8 +2572,8 @@ NULL
 #'   \item{\code{selection_fdr}}{`r selection_fdr()`} 
 #' }
 #' @details 
-#'   Unfiltered ATAC differential analysis results are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/ATAC_BAT_DA.rda> 
+#'   Unfiltered ATAC differential analysis results are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/ATAC_BAT_DA.rda> 
 #'   is the file for brown adipose tissue (BAT) results. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -2618,8 +2618,8 @@ NULL
 #'   \item{\code{selection_fdr}}{`r selection_fdr()`}
 #' }
 #' @details 
-#'   Unfiltered METHYL differential analysis results are only available via download from Google Cloud Storage. 
-#'   For example, <https://storage.googleapis.com/motrpac-rat-training-6mo-extdata/epigen-rda/METHYL_BAT_DA.rda> 
+#'   Unfiltered METHYL differential analysis results are only available via download. 
+#'   For example, <https://dphqiv9oyjcoc.cloudfront.net/epigen-rda/METHYL_BAT_DA.rda> 
 #'   is the file for brown adipose tissue (BAT) results. You can change the name of the file to specify other tissues including:
 #'   HEART, HIPPOC, KIDNEY, LIVER, LUNG, SKMGN (gastrocnemius skeletal muscle), and WATSC (subcutaneous white adipose tissue).
 #'   You can also use [MotrpacRatTraining6mo::get_rdata_from_url()] 
@@ -2698,7 +2698,7 @@ NULL
 #' @details 
 #'   While the more commonly-used timewise summary statistics are available directly in 
 #'   this package (e.g., [TRNSCRPT_DA], [PROTEOME_DA], [IMMUNO_DA], [METAB_DA], [METAB_DA_METAREG], [TRAINING_REGULATED_FEATURES], [REPFDR_INPUTS]),
-#'   training summary statistics are available for download from Google Cloud Storage. 
+#'   training summary statistics are available for download. 
 #'   Use [MotrpacRatTraining6mo::load_training_da()] to download results for a given tissue and ome. 
 #'   Note that the adjusted p-value from the training differential analysis is already included in the 
 #'   timewise summary statistics as \code{selection_fdr}. 
