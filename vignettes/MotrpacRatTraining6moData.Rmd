@@ -302,9 +302,9 @@ Here is a brief summary of the kinds of data included in this package:
     `PROT_META`, `ACETYL_META`, `UBIQ_META`\
 -   Raw counts for RNA-Seq (TRNSCRPT), ATAC-Seq (ATAC), and RRBS
     (METHYL) data, e.g., `TRNSCRPT_LIVER_RAW_COUNTS`. Note that
-    epigenetic data (ATAC and METHYL) must be downloaded from Google
-    Cloud Storage. See more details
-    [here](https://motrpac.github.io/MotrpacRatTraining6moData/index.html#access-epigenomics-data-through-google-cloud-storage).\
+    epigenetic data (ATAC and METHYL) must be downloaded separately.
+    See more details
+    [here](https://motrpac.github.io/MotrpacRatTraining6moData/index.html#download-the-full-epigenomics-data).\
 -   Normalized sample-level data, e.g., `TRNSCRPT_SKMGN_NORM_DATA`\
 -   Differential analysis results, e.g., `HEART_PROT_DA`
 -   Sample outliers excluded from differential analysis, `OUTLIERS`\

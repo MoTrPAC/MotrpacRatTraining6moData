@@ -66,7 +66,7 @@ One data frame per data type and tissue.
 \details{
 While the more commonly-used timewise summary statistics are available directly in
 this package (e.g., \link{TRNSCRPT_DA}, \link{PROTEOME_DA}, \link{IMMUNO_DA}, \link{METAB_DA}, \link{METAB_DA_METAREG}, \link{TRAINING_REGULATED_FEATURES}, \link{REPFDR_INPUTS}),
-training summary statistics are available for download from Google Cloud Storage.
+training summary statistics are available for download.
 Use \code{\link[MotrpacRatTraining6mo:load_training_da]{MotrpacRatTraining6mo::load_training_da()}} to download results for a given tissue and ome.
 Note that the adjusted p-value from the training differential analysis is already included in the
 timewise summary statistics as \code{selection_fdr}.

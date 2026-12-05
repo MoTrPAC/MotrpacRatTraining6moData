@@ -21,7 +21,7 @@ choose `Watch` > `Custom` > `Releases`.**
   * [Troubleshooting](#troubleshooting)
   * [Last resort](#last-resort)
 * [Explore available data objects](#explore-available-data-objects)
-* [Access epigenomics data through Google Cloud Storage](#access-epigenomics-data-through-google-cloud-storage)
+* [Download the full epigenomics data](#download-the-full-epigenomics-data)
 * [Getting help](#getting-help)
 * [Acknowledgements](#acknowledgements)
 * [Licenses](#licenses)
@@ -139,7 +139,7 @@ head(TRNSCRPT_LIVER_DA)
 
 <a name="access-epigenomics-data-through-google-cloud-storage"></a>
 
-## Access epigenomics data through Content Delivery Network (CDN)
+## Download the full epigenomics data
 
 Due to file size, only normalized sample-level data and differential analysis results 
 corresponding to **training-regulated features** (5% IHW FDR) are contained in this package
