@@ -1349,8 +1349,8 @@ NULL
 #'   \code{--use-bases-mask Y*,I8Y*,I*,Y* --mask-short-adapter-reads 0 --minimum-trimmed-read-length 0} 
 #'   (Illumina, San Diego, CA, USA), and UMIs in the index FASTQ files were attached to the read FASTQ files. 
 #'   The regular 5' and 3' adapters were trimmed with TrimGalore (v1.18), and the diversity adapter 
-#'   that is about 0 to 3 bases of RDD (R={A or G} and D={A, G, or T}) that is added before YGG 
-#'   (Y={C or T} depending on the methylation) from the YGG MspI cut signature was trimmed with 
+#'   that is about 0 to 3 bases of RDD (R=\{A or G\} and D=\{A, G, or T\}) that is added before YGG 
+#'   (Y=\{C or T\} depending on the methylation) from the YGG MspI cut signature was trimmed with 
 #'   the NuGEN script "trimRRBSdiversityAdaptCustomers.py" (<https://github.com/nugentechnologies/NuMetRRBS>).  
 #'   FastQC (v0.11.8) was used to generate pre-alignment QC metrics3. Bismark (v0.20.0) was used to index 
 #'   and align reads to release 96 of the Ensembl Rattus norvegicus (rn6) genome and gene annotation. 
@@ -1387,8 +1387,8 @@ NULL
 #'   \code{--use-bases-mask Y*,I8Y*,I*,Y* --mask-short-adapter-reads 0 --minimum-trimmed-read-length 0} 
 #'   (Illumina, San Diego, CA, USA), and UMIs in the index FASTQ files were attached to the read FASTQ files. 
 #'   The regular 5' and 3' adapters were trimmed with TrimGalore (v1.18), and the diversity adapter 
-#'   that is about 0 to 3 bases of RDD (R={A or G} and D={A, G, or T}) that is added before YGG 
-#'   (Y={C or T} depending on the methylation) from the YGG MspI cut signature was trimmed with 
+#'   that is about 0 to 3 bases of RDD (R=\{A or G\} and D=\{A, G, or T\}) that is added before YGG 
+#'   (Y=\{C or T\} depending on the methylation) from the YGG MspI cut signature was trimmed with 
 #'   the NuGEN script "trimRRBSdiversityAdaptCustomers.py" (<https://github.com/nugentechnologies/NuMetRRBS>).  
 #'   FastQC (v0.11.8) was used to generate pre-alignment QC metrics3. Bismark (v0.20.0) was used to index 
 #'   and align reads to release 96 of the Ensembl Rattus norvegicus (rn6) genome and gene annotation. 
@@ -2784,20 +2784,20 @@ NULL
 #' }
 #' @details 
 #'   Given the posteriors Pr(h|z_i) computed using [repfdr::repfdr()] where h is a configuration
-#'   vector in {-1,0,1}^8 (specifying the 8 analyzed groups, 4 time points in males and females),
+#'   vector in \{-1,0,1\}^8 (specifying the 8 analyzed groups, 4 time points in males and females),
 #'   and z_i is the vector of z-scores of analyte i, we assign analytes to "states". 
-#'   A state is a tuple (s_{m,j}, s_{f,j}), where s_{m,j} is the differential abundance 
+#'   A state is a tuple (s_\{m,j\}, s_\{f,j\}), where s_\{m,j\} is the differential abundance 
 #'   state null, up, or down (0,1, and -1 in the notation above, respectively) in males 
-#'   at time point j, and s_{f,j} is defined similarly for females (at time point j). 
+#'   at time point j, and s_\{f,j\} is defined similarly for females (at time point j). 
 #'   Thus, we have nine possible states in each time point. 
 #'   For example, assume we inspect analyte i in time point j, asking if the abundance is 
 #'   up-regulated in males while null in females. Then, we sum over all posteriors Pr(h|z_i) 
 #'   such that males are up-regulated and females have 0. 
 #'   If the resulting value is greater than 0.5, then we say that analyte i belongs to the 
-#'   node set S(s_{m,j}, s_{f,j}). Thus, we use S(s_{m,j}, s_{f,j}) to denote all analytes 
-#'   that belong to a state (s_{m,j}, s_{f,j}). 
+#'   node set S(s_\{m,j\}, s_\{f,j\}). Thus, we use S(s_\{m,j\}, s_\{f,j\}) to denote all analytes 
+#'   that belong to a state (s_\{m,j\}, s_\{f,j\}). 
 #'   Then, for every pair of states from adjacent time points j and j+1 we define their 
-#'   edge set as the intersection of S(s_{m,j}, s_{f,j}) and S(s_{m,j+1}, s_{f,j+1}). 
+#'   edge set as the intersection of S(s_\{m,j\}, s_\{f,j\}) and S(s_\{m,j+1\}, s_\{f,j+1\}). 
 #'   Thus, thenode sets edge sets together define a tree structure that represent different 
 #'   differential patterns over sex and time.
 "GRAPH_STATES"
