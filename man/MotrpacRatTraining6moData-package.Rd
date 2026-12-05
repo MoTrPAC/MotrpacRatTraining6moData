@@ -21,6 +21,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Nicole Gay \email{nicole.r.gay@gmail.com}
   \item Pierre Jean Beltran \email{pjeanbeltran@gmail.com}
   \item David Amar \email{ddam.am@gmail.com}
   \item David Jimenez-Morales \email{davidjm@stanford.edu}
